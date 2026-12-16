@@ -1,0 +1,17 @@
+name: Suggest a feature
+description: Share an improvement to replay review or practice
+title: "[Feature] "
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: What were you trying to do?
+      description: Keep personal information and replay files out of public reports.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would make it easier?
+    validations:
+      required: true

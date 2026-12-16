@@ -1,0 +1,44 @@
+name: Report a bug
+description: Something did not work as expected in Scouter
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports are public. Please remove connect codes, personal paths, account details and private files.
+        [Report security problems privately](https://github.com/emanation-labs/scouter-downloads/security/advisories/new).
+  - type: input
+    id: versions
+    attributes:
+      label: Scouter and Windows versions
+      description: Find Scouter’s version in the lower-left corner.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Setup or updates
+        - Library or profiles
+        - Replay playback
+        - Overview or Dojo
+        - Goals, Journal or Notes
+        - Highlights or video exports
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the Slippi Playback version for video playback issues.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include any error message with personal details removed.
+    validations:
+      required: true
