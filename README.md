@@ -18,11 +18,11 @@
 | Replays and Notes | Filter matches, review a stock and leave a note at a specific frame. |
 | Overview and Dojo | Look for recurring decisions and compare them against actual replay moments. |
 | Goals and Journal | Track a finding, create your own practice goal or reflect on a session. |
-| Highlights | Find a sequence, save a clip or put together a montage. Review disk use under Storage. |
+| Highlights | Save a clip or start with one of eight Auto Montage presets. Edit the selection before exporting. |
 
 **Game footage** requires your own compatible Melee NTSC 1.02 ISO or GCM and Slippi Playback. Install [Slippi Launcher](https://slippi.gg/downloads) and check playback in Scouter’s settings. Scouter supports Playback 3.7.0 and 3.5.2. Regular Dolphin and Slippi Netplay cannot play embedded replays here. The game and emulator are distributed separately.
 
-**MP4 rendering** also needs [FFmpeg](https://ffmpeg.org/download.html) with H.264 (libx264) and AAC support. Select your trusted ffmpeg.exe when prompted. Browsing replays and analyzing games do not require FFmpeg.
+**MP4 export** uses [FFmpeg](https://ffmpeg.org/download.html) with H.264 (libx264) and AAC support. Starting with Scouter 0.19.0 on Windows x64, Scouter looks for a compatible copy. If needed, accept the verified download or choose your own executable. Manage the encoder, export folders and disk usage under **Highlights → Storage**. Browsing and analysis work without FFmpeg.
 
 ## Updates and support
 

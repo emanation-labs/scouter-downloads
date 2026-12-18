@@ -7,7 +7,7 @@ Scouter analyzes replay data on your computer. The replay library, analysis resu
 - Looking up a rating sends a connect code to Slippi. This can include opponents shown in replay views, as well as your own profiles.
 - Checking for updates and downloading installers contacts GitHub and its file delivery services.
 - These services can see network information such as your IP address. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Slippi](https://slippi.gg/).
-- Slippi Playback and FFmpeg are separate programs that you supply. Use trusted copies.
+- Scouter uses your local Slippi Playback installation. For video export, you can use a compatible copy of FFmpeg or approve a download from the publisher on GitHub. Encoding runs locally. Scouter does not send replays or videos to the publisher.
 
 ## Local files
 
