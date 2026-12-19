@@ -1,0 +1,74 @@
+name: Review a finding or a missed clip
+description: Flag questionable advice, numbers, goal progress or highlight detection. Examples that worked well help too.
+title: '[Analysis] '
+labels:
+- question
+body:
+  - type: markdown
+    attributes:
+      value: '**This is public.** Check your title, text and screenshots for names, connect codes, email addresses and file paths. Leave out raw logs, replay files and game images. [Report a security issue privately](https://github.com/emanation-labs/scouter-downloads/security/advisories/new).'
+  - type: dropdown
+    id: area
+    attributes:
+      label: What are you reviewing?
+      options:
+      - Overview or play style
+      - Dojo advice or situations
+      - Over time or archived advice
+      - Goal progress
+      - Highlight detection
+      - Auto Montage selection
+      - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Scouter version
+      description: Look in the bottom-left corner. If Scouter won’t open, use the version in the installer name or enter “unknown”.
+      placeholder: 0.19.1
+    validations:
+      required: true
+  - type: dropdown
+    id: assessment
+    attributes:
+      label: How did it look to you?
+      options:
+      - Looks incorrect
+      - Something was missed
+      - Hard to understand
+      - Correct but unhelpful
+      - Useful or spot on
+      - Not sure
+    validations:
+      required: true
+  - type: input
+    id: situation
+    attributes:
+      label: Which character and situation?
+      description: Use characters and the advice or clip title. Leave out player tags.
+      placeholder: Fox vs. Marth, tech toward center
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: What did Scouter say or miss?
+      description: Quote the finding or describe it. Include the numbers if you can.
+      placeholder: The card says I was caught first on 18 of 36 attempts.
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: What did you see in the replay or expect to see?
+      description: Your read helps us separate detection errors from unclear wording. A timestamp, stage and a short description are enough.
+      placeholder: On Battlefield at 0:41 I rolled toward the edge. That example appears under techs toward center.
+    validations:
+      required: true
+  - type: input
+    id: scope
+    attributes:
+      label: Analysis context
+      description: If relevant, include the match count, date range, active filters or most recent analysis. No profile names.
+      placeholder: 48 matches, past two weeks, Fox only

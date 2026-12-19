@@ -1,17 +1,41 @@
-name: Suggest a feature
-description: Share an improvement to replay review or practice
-title: "[Feature] "
+name: Give feedback or suggest a feature
+description: Share an idea, a confusing part of the interface or something you want us to keep.
+title: '[Feedback] '
+labels:
+- enhancement
 body:
+  - type: markdown
+    attributes:
+      value: '**This is public.** Check your title, text and screenshots for names, connect codes, email addresses and file paths. Leave out raw logs, replay files and game images. [Report a security issue privately](https://github.com/emanation-labs/scouter-downloads/security/advisories/new).'
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of feedback?
+      options:
+      - Feature idea
+      - Hard to use or understand
+      - Accessibility
+      - Something that works well
+      - Other
+    validations:
+      required: true
   - type: textarea
     id: situation
     attributes:
       label: What were you trying to do?
-      description: Keep personal information and replay files out of public reports.
+      description: Which screen were you on and what did you want to accomplish?
+      placeholder: After a set I want to compare my last two games against the same character.
     validations:
       required: true
   - type: textarea
     id: suggestion
     attributes:
-      label: What would make it easier?
+      label: What would you change or keep, and why?
+      description: A concrete example helps. You don’t need to design a solution.
     validations:
       required: true
+  - type: input
+    id: version
+    attributes:
+      label: Scouter version, if known
+      description: Look in the bottom-left corner.

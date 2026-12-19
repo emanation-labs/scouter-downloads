@@ -6,10 +6,32 @@
   &nbsp; · &nbsp; <a href="#what-you-need">Requirements</a>
   &nbsp; · &nbsp; <a href="#your-first-session">Setup</a>
   &nbsp; · &nbsp; <a href="#troubleshooting">Troubleshooting</a>
-  &nbsp; · &nbsp; <a href="https://github.com/emanation-labs/scouter-downloads/issues/new/choose">Report a bug</a>
+  &nbsp; · &nbsp; <a href="https://github.com/emanation-labs/scouter-downloads/issues/new/choose"><strong>Bugs &amp; feedback</strong></a>
 </p>
 
 **Scouter is a free Windows companion for Melee players.** Find out when you keep getting grabbed out of shield, watch the exchanges behind the numbers, then track what changes over your next few sessions. When you land a zero-to-death, you can save that too.
+
+## Bugs & feedback
+
+| What happened? | Start here |
+| --- | --- |
+| Scouter crashed, got stuck or lost your place | [Report a bug](https://github.com/emanation-labs/scouter-downloads/issues/new?template=bug.yml) |
+| A replay won’t play or a montage won’t export | [Playback & MP4 help](https://github.com/emanation-labs/scouter-downloads/issues/new?template=playback.yml) |
+| Dojo got a read wrong, a goal looks off or a highlight was missed | [Review a finding or clip](https://github.com/emanation-labs/scouter-downloads/issues/new?template=analysis.yml) |
+| Something clicked, felt clunky or could be better | [Give feedback or suggest a feature](https://github.com/emanation-labs/scouter-downloads/issues/new?template=feature.yml) |
+
+**GitHub issues are public.** Remove player names, connect codes and personal file paths from text and screenshots. Keep raw logs, replays and game images off the thread. [Report a security issue privately](SECURITY.md).
+
+<details>
+<summary><strong>What makes a useful report?</strong></summary>
+
+[Search existing reports](https://github.com/emanation-labs/scouter-downloads/issues) first. If someone has the same problem, add a detail that might explain when it happens. A short example is plenty.
+
+> Scouter 0.19.1 on Windows 11. In Dojo I opened “Tech toward center” and clicked Watch. In the Fox vs. Marth example at 0:41 on Battlefield, Fox rolled toward the edge. I expected this example under “Away from center”. The other two examples looked right.
+
+Look in Scouter’s bottom-left corner for the version. For a crash, tell us the last thing you clicked and whether it happens every time. If you’re sharing feedback elsewhere, you can use the same format.
+
+</details>
 
 ## What you need
 
@@ -98,7 +120,7 @@ Question answering is unavailable in this beta. You can read previously saved qu
 
 ## Updates and support
 
-Check the lower-left corner of Scouter for updates or get the [latest installer](https://github.com/emanation-labs/scouter-downloads/releases/latest). For help, include your Scouter version, Windows version and steps to reproduce the problem. Remove names, connect codes and file paths from screenshots before posting.
+Check the lower-left corner of Scouter for updates or get the [latest installer](https://github.com/emanation-labs/scouter-downloads/releases/latest). For help, [choose a report form](#bugs--feedback).
 
 [Report a problem](https://github.com/emanation-labs/scouter-downloads/issues/new/choose) · [Report a security issue privately](SECURITY.md) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md) · [scouter.win](https://scouter.win/)
 

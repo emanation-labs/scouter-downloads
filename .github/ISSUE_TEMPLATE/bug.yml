@@ -1,44 +1,79 @@
 name: Report a bug
-description: Something did not work as expected in Scouter
-title: "[Bug] "
+description: Crashes, setup, updates, replay folders, profiles or something else that broke.
+title: '[Bug] '
+labels:
+- bug
 body:
   - type: markdown
     attributes:
-      value: |
-        Reports are public. Please remove connect codes, personal paths, account details and private files.
-        [Report security problems privately](https://github.com/emanation-labs/scouter-downloads/security/advisories/new).
-  - type: input
-    id: versions
-    attributes:
-      label: Scouter and Windows versions
-      description: Find Scouter’s version in the lower-left corner.
-    validations:
-      required: true
+      value: '**This is public.** Check your title, text and screenshots for names, connect codes, email addresses and file paths. Leave out raw logs, replay files and game images. [Report a security issue privately](https://github.com/emanation-labs/scouter-downloads/security/advisories/new).'
   - type: dropdown
     id: area
     attributes:
-      label: Where does it happen?
+      label: Where did it happen?
       options:
-        - Setup or updates
-        - Library or profiles
-        - Replay playback
-        - Overview or Dojo
-        - Goals, Journal or Notes
-        - Highlights or video exports
-        - Other
+      - Setup or updates
+      - Library, filters or profiles
+      - Replays or Notes
+      - Overview or Dojo
+      - Goals or Journal
+      - Highlights or Montages
+      - Settings
+      - Performance or display
+      - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Scouter version
+      description: Look in the bottom-left corner. If Scouter won’t open, use the version in the installer name or enter “unknown”.
+      placeholder: 0.19.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win + R and run `winver`. Copy only the version and build.
+      placeholder: Windows 11 24H2, build 26100
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this happen?
+      options:
+      - Every time
+      - Sometimes
+      - Only once
+      - I haven’t tried again
     validations:
       required: true
   - type: textarea
-    id: reproduce
+    id: steps
     attributes:
-      label: Steps to reproduce
-      description: Include the Slippi Playback version for video playback issues.
+      label: How can we reproduce it?
+      description: Start with the screen you were on. A short list of clicks or keys is enough.
+      placeholder: |-
+        1. Open Replays
+        2. Filter by stage
+        3. Switch folders
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: What did you expect to happen?
     validations:
       required: true
   - type: textarea
     id: result
     attributes:
-      label: What happened, and what did you expect?
-      description: Include any error message with personal details removed.
+      label: What happened instead?
+      description: Include anything you tried and whether it helped.
     validations:
       required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Exact error or extra context
+      description: Paste just the relevant error with private details removed. If it started after an update, mention the last version that worked.

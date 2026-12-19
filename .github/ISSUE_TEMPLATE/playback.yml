@@ -1,0 +1,85 @@
+name: Playback or montage problem
+description: Game footage, seeking, audio, FFmpeg setup, MP4 exports or a montage that won’t play.
+title: '[Playback] '
+labels:
+- bug
+body:
+  - type: markdown
+    attributes:
+      value: '**This is public.** Check your title, text and screenshots for names, connect codes, email addresses and file paths. Leave out raw logs, replay files and game images. [Report a security issue privately](https://github.com/emanation-labs/scouter-downloads/security/advisories/new).'
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where does it go wrong?
+      options:
+      - Starting Slippi Playback
+      - Watching or seeking in Replays
+      - Playing a Dojo example
+      - Watching a highlight
+      - Building or editing a montage
+      - Setting up FFmpeg
+      - Rendering or saving an MP4
+      - Playing an exported MP4
+      - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Scouter version
+      description: Look in the bottom-left corner. If Scouter won’t open, use the version in the installer name or enter “unknown”.
+      placeholder: 0.19.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win + R and run `winver`. Copy only the version and build.
+      placeholder: Windows 11 24H2, build 26100
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this happen?
+      options:
+      - Every time
+      - Sometimes
+      - Only once
+      - I haven’t tried again
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: What did you do, what did you expect and what happened?
+      description: Include whether it affects one replay or all of them. For exports, share the preset, duration and where progress stopped.
+      placeholder: I can play single clips. With Greatest Hits set to 30 seconds, exporting stops at the second clip every time.
+    validations:
+      required: true
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Does the same replay play in Slippi Launcher?
+      options:
+      - 'Yes'
+      - 'No'
+      - Haven’t tried
+      - Doesn’t apply
+  - type: input
+    id: playback
+    attributes:
+      label: Slippi Playback version
+      description: If you know it, give the Playback build, not the Launcher version. No local paths.
+  - type: dropdown
+    id: encoder
+    attributes:
+      label: How did you set up FFmpeg?
+      options:
+      - Automatic setup in Scouter
+      - Selected my own FFmpeg
+      - Not sure or not applicable
+  - type: textarea
+    id: error
+    attributes:
+      label: Exact error or extra context
+      description: Paste just the relevant error with private details removed. If it started after an update, mention the last version that worked.
