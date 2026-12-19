@@ -1,33 +1,105 @@
-# Scouter
+<p align="center">
+  <a href="https://scouter.win/"><img src="images/cover.png" alt="Scouter Beta — Slippi replay analysis for Super Smash Bros. Melee" width="100%"></a>
+</p>
+<p align="center">
+  <strong><a href="https://github.com/emanation-labs/scouter-downloads/releases/latest">Download for Windows x64</a></strong>
+  &nbsp; · &nbsp; <a href="#what-you-need">Requirements</a>
+  &nbsp; · &nbsp; <a href="#your-first-session">Setup</a>
+  &nbsp; · &nbsp; <a href="#troubleshooting">Troubleshooting</a>
+  &nbsp; · &nbsp; <a href="https://github.com/emanation-labs/scouter-downloads/issues/new/choose">Report a bug</a>
+</p>
 
-**Review Slippi replays, track your habits, and save your best plays on Windows.**
+**Scouter is a free Windows companion for Melee players.** Find out when you keep getting grabbed out of shield, watch the exchanges behind the numbers, then track what changes over your next few sessions. When you land a zero-to-death, you can save that too.
 
-[Download the latest Windows x64 release](https://github.com/emanation-labs/scouter-downloads/releases/latest) · [Report a problem](https://github.com/emanation-labs/scouter-downloads/issues/new/choose) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md)
+## What you need
 
-## Get started
+**Start with your `.slp` files.** You can browse replays, review position and input data, and analyze matches without installing a video encoder or configuring an emulator.
 
-1. Open the latest release and download **Scouter-Setup-…-x64.exe** under Assets. The other files support automatic updates. GitHub’s source archives contain this documentation.
-2. Run the installer. Some builds are unsigned and may trigger a Windows warning. Before running a file, check its origin and compare its SHA-256 with the digest on the GitHub release. Stop if they differ.
-3. Connect your personal Slippi replay folder and enter your connect code. Choose how far back to look. You can browse other collections separately.
-4. Open **Overview** to analyze your games. Short matches under 40 seconds are hidden by default.
-
-## What you can do
-
-| Section | Try this |
+| I want to… | What to set up |
 | --- | --- |
-| Replays and Notes | Filter matches, review a stock and leave a note at a specific frame. |
-| Overview and Dojo | Look for recurring decisions and compare them against actual replay moments. |
-| Goals and Journal | Track a finding, create your own practice goal or reflect on a session. |
-| Highlights | Save a clip or start with one of eight Auto Montage presets. Edit the selection before exporting. |
+| Browse replays and leave timestamped notes | Choose a replay folder. Add other players’ collections separately to keep them out of your training history. |
+| Get personal analysis, track goals or find highlights | Connect your personal folder and enter your Slippi connect code. Run **Overview → Analyze** for training and **Highlights → Analyze** for clips. These scans are independent. |
+| Watch match footage, Dojo moments or highlight clips | Install [Slippi Launcher](https://slippi.gg/downloads) and its **Playback** build. Supply your own Melee **NTSC 1.02** game image (`.iso` or `.gcm`). Check **Settings → Playback**. |
+| Use the 3D guides in Dojo | Set the game image in Playback settings. Scouter reads the models locally for supported examples. |
+| Export an MP4 or render a montage | Set up game footage first. Scouter checks for **FFmpeg** on your first export. Choose **Install automatically** if prompted, or [use your own copy](#video-export). |
 
-**Game footage** requires your own compatible Melee NTSC 1.02 ISO or GCM and Slippi Playback. Install [Slippi Launcher](https://slippi.gg/downloads) and check playback in Scouter’s settings. Scouter supports Playback 3.7.0 and 3.5.2. Regular Dolphin and Slippi Netplay cannot play embedded replays here. The game and emulator are distributed separately.
+### System requirements
 
-**MP4 export** uses [FFmpeg](https://ffmpeg.org/download.html) with H.264 (libx264) and AAC support. Starting with Scouter 0.19.0 on Windows x64, Scouter looks for a compatible copy. If needed, accept the verified download or choose your own executable. Manage the encoder, export folders and disk usage under **Highlights → Storage**. Browsing and analysis work without FFmpeg.
+- **Windows x64** on an Intel or AMD PC. We recommend an up-to-date Windows 11 installation. The app window needs at least **1024 × 700** of usable space after display scaling.
+- **Playback** runs Slippi on your PC. Playing a replay smoothly in Slippi Launcher is a useful check before setting up footage in Scouter.
+- **Storage** varies with your replay library and saved videos. Leave several GB free for video work. Temporary frames can take much more space than the final MP4.
+- **Internet** is used for Slippi rating lookups, update checks and optional downloads. Replay analysis runs locally. [Privacy and local files](PRIVACY.md)
+
+## Your first session
+
+1. **Install.** Open the [latest release](https://github.com/emanation-labs/scouter-downloads/releases/latest) and choose the file ending in **`-x64.exe`** under Assets. The blockmap and `latest.yml` support updates. GitHub’s source archives contain this documentation.
+2. **Pick your games.** Choose your main Slippi folder, a history range and your connect code. If you use multiple accounts, switch profiles or combine them. Matches under 40 seconds are hidden by default.
+3. **Find a pattern.** Run **Analyze** in Overview. Open a finding in **Dojo** and check the examples. Try a different response, track it in **Goals**, and write down what you tried in **Journal**.
+
+> [!IMPORTANT]
+> The Windows beta is unsigned. Windows may show an unknown publisher warning. [Verify the installer](https://scouter.win/#unsigned) against the SHA-256 digest on its GitHub release. If the values differ, do not run it. Keep Windows security protections enabled.
+
+## Inside Scouter
+
+<table>
+  <tr>
+    <td width="50%"><a href="images/overview.jpg"><img src="images/overview.jpg" alt="Overview showing a sample player’s rating, character usage and matchup record"></a><br><strong>Overview</strong><br>See who you play, which matchups give you trouble and where to start practicing.</td>
+    <td width="50%"><a href="images/dojo.jpg"><img src="images/dojo.jpg" alt="A Dojo finding about dropping shield against an attacking opponent"></a><br><strong>Dojo</strong><br>Compare similar decisions and jump to real examples, including times your choice worked.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="images/replays.jpg"><img src="images/replays.jpg" alt="Replay Data view with a searchable library, stock markers and a timestamped note"></a><br><strong>Replays &amp; Notes</strong><br>Search by matchup, stage or date. Step through a stock and bookmark the exact frame.</td>
+    <td width="50%"><a href="images/goals.jpg"><img src="images/goals.jpg" alt="A tracked tech choice with weekly results and 20-game checkpoints"></a><br><strong>Goals &amp; Journal</strong><br>Track a Dojo finding or create a goal. Compare weekly results and 20-game checkpoints, then log a session reflection.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="images/highlights.jpg"><img src="images/highlights.jpg" alt="Highlights library with a zero-to-death and a list of other plays"></a><br><strong>Highlights</strong><br>Find standout stocks, mark favorites and keep clips from the sessions you want to remember.</td>
+    <td width="50%"><a href="images/presets.png"><img src="images/presets.png" alt="Auto Montage with eight presets and three target lengths"></a><br><strong>Auto Montage</strong><br>Pick a theme like Rivalry or Clutch Factor. Review the cuts and export game footage.</td>
+  </tr>
+</table>
+
+<sub>Screenshots use demo matches. Select an image to see it full size.</sub>
+
+## Video export
+
+Scouter checks for a working encoder before exporting. If you want to prepare it ahead of time, open **Highlights → Storage** or **Settings → Storage**.
+
+- **Set up** offers a verified download of FFmpeg 9.1 Essentials from Gyan Doshi on GitHub (about 114 MB). Scouter asks before downloading. [License and source information](CREDITS.md)
+- **Locate** lets you choose a trusted `ffmpeg.exe` with H.264 (`libx264`) and AAC support. Scouter tests both before using it.
+- **Storage** shows disk usage and export folders. **Montages** lets you browse, rename or delete finished videos. Adding an existing MP4 links the original file. Check its path before deleting it.
+
+## Troubleshooting
+
+<details>
+<summary><strong>Why does a replay show dots instead of game footage?</strong></summary>
+
+Data view shows the recorded positions and inputs. For footage, check **Settings → Playback**. Use official **Slippi Playback 3.7.0 or 3.5.2**. Regular Dolphin and Slippi Netplay are incompatible with embedded playback. Confirm the game image and select **Game footage** in Replays. Real matches open paused when configured. Scouter remembers an explicit switch to Data view.
+
+</details>
+
+<details>
+<summary><strong>Why does Dolphin flash briefly or take a moment to seek?</strong></summary>
+
+On some Windows systems the Slippi window appears briefly while Scouter attaches it to the player. A long jump can take a few seconds while Dolphin reconstructs the match. If playback never appears, try the same replay in Slippi Launcher and verify the paths in Playback settings.
+
+</details>
+
+<details>
+<summary><strong>Where are my matches or my next report?</strong></summary>
+
+Check the selected folder, profile, history range and replay filters. Expand the matches-ready count for indexing details. Training focuses on the last 14 days and can use up to three months for trends. After the first report, a normal refresh becomes available after 20 new eligible games. Highlights has its own scan.
+
+</details>
+
+<details>
+<summary><strong>Why is Questions disabled?</strong></summary>
+
+Question answering is unavailable in this beta. You can read previously saved questions and add timestamped notes.
+
+</details>
 
 ## Updates and support
 
-Scouter checks this repository for public updates. Check the lower-left corner of the app for the installed version and update controls. You can also download the latest installer above.
+Check the lower-left corner of Scouter for updates or get the [latest installer](https://github.com/emanation-labs/scouter-downloads/releases/latest). For help, include your Scouter version, Windows version and steps to reproduce the problem. Remove names, connect codes and file paths from screenshots before posting.
 
-Use [Issues](https://github.com/emanation-labs/scouter-downloads/issues/new/choose) for reproducible bugs and feature suggestions. Keep personal files and identifying details out of public reports. For security problems, use [private reporting](SECURITY.md).
+[Report a problem](https://github.com/emanation-labs/scouter-downloads/issues/new/choose) · [Report a security issue privately](SECURITY.md) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md) · [scouter.win](https://scouter.win/)
 
-This repository hosts Windows builds, documentation and support. Scouter’s application source is private. Third-party components retain their own licenses. Scouter is an independent project unaffiliated with Nintendo, HAL Laboratory or Project Slippi.
+This repository hosts downloads, documentation and support. Scouter’s application source is private. The game and emulator are distributed separately. Scouter is an independent project unaffiliated with Nintendo, HAL Laboratory or Project Slippi.
