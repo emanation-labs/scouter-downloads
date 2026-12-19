@@ -3,3 +3,6 @@ contact_links:
   - name: Report a security issue privately
     url: https://github.com/emanation-labs/scouter-downloads/security/advisories/new
     about: Send a confidential report to the maintainers.
+  - name: Join the Scouter Discord
+    url: https://discord.gg/MvNUzzHwDF
+    about: Get setup help, discuss Dojo advice or share clips with other players.

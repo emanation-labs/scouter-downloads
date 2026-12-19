@@ -3,6 +3,7 @@
 </p>
 <p align="center">
   <strong><a href="https://github.com/emanation-labs/scouter-downloads/releases/latest">Download for Windows x64</a></strong>
+  &nbsp; · &nbsp; <strong><a href="https://discord.gg/MvNUzzHwDF">Join the Discord</a></strong>
   &nbsp; · &nbsp; <a href="#what-you-need">Requirements</a>
   &nbsp; · &nbsp; <a href="#your-first-session">Setup</a>
   &nbsp; · &nbsp; <a href="#troubleshooting">Troubleshooting</a>
@@ -13,6 +14,8 @@
 
 ## Bugs & feedback
 
+[Join the Scouter Discord](https://discord.gg/MvNUzzHwDF) to get help, compare Dojo findings or share clips. You can report a problem there without a GitHub account. To track a report here, choose a form below.
+
 | What happened? | Start here |
 | --- | --- |
 | Scouter crashed, got stuck or lost your place | [Report a bug](https://github.com/emanation-labs/scouter-downloads/issues/new?template=bug.yml) |
@@ -20,7 +23,7 @@
 | Dojo got a read wrong, a goal looks off or a highlight was missed | [Review a finding or clip](https://github.com/emanation-labs/scouter-downloads/issues/new?template=analysis.yml) |
 | Something clicked, felt clunky or could be better | [Give feedback or suggest a feature](https://github.com/emanation-labs/scouter-downloads/issues/new?template=feature.yml) |
 
-**GitHub issues are public.** Remove player names, connect codes and personal file paths from text and screenshots. Keep raw logs, replays and game images off the thread. [Report a security issue privately](SECURITY.md).
+**GitHub issues and public Discord channels are visible to others.** Remove player names, connect codes and personal file paths from text and screenshots. Keep raw logs, replays and game images off the thread. [Report a security issue privately](SECURITY.md).
 
 <details>
 <summary><strong>What makes a useful report?</strong></summary>
