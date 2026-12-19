@@ -12,6 +12,12 @@
 
 **Scouter is a free Windows companion for Melee players.** Find out when you keep getting grabbed out of shield, watch the exchanges behind the numbers, then track what changes over your next few sessions. When you land a zero-to-death, you can save that too.
 
+## Thank you, [Fizzi](https://github.com/JLaferri) and the [Project Slippi](https://slippi.gg/) team
+
+**Scouter wouldn’t exist without Slippi.** The replay format you created and [slippi-js](https://github.com/project-slippi/slippi-js) let us analyze matches frame by frame. With [Slippi Playback](https://github.com/project-slippi/Ishiiruka), players can jump from a Dojo finding straight to the exchange behind it.
+
+Special thanks to the [Dolphin](https://github.com/dolphin-emu/dolphin) and [Ishiiruka](https://github.com/Tinob/Ishiiruka) developers for making Melee playback possible. [Full credits and licenses](CREDITS.md)
+
 ## Bugs & feedback
 
 [Join the Scouter Discord](https://discord.gg/MvNUzzHwDF) to get help, compare Dojo findings or share clips. You can report a problem there without a GitHub account. To track a report here, choose a form below.
