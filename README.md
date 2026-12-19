@@ -78,7 +78,7 @@ Look in Scouter’s bottom-left corner for the version. For a crash, tell us the
     <td width="50%"><a href="images/dojo.jpg"><img src="images/dojo.jpg" alt="A Dojo finding about dropping shield against an attacking opponent"></a><br><strong>Dojo</strong><br>Compare similar decisions and jump to real examples, including times your choice worked.</td>
   </tr>
   <tr>
-    <td width="50%"><a href="images/replays.jpg"><img src="images/replays.jpg" alt="Replay Data view with a searchable library, stock markers and a timestamped note"></a><br><strong>Replays &amp; Notes</strong><br>Search by matchup, stage or date. Step through a stock and bookmark the exact frame.</td>
+    <td width="50%"><a href="images/replays.jpg"><img src="images/replays.jpg" alt="Fox hitting Marth on Dream Land in Slippi Playback, with Scouter’s stock markers and a timestamped note"></a><br><strong>Replays &amp; Notes</strong><br>Find a matchup, step through the footage and leave a note on the exact frame.</td>
     <td width="50%"><a href="images/goals.jpg"><img src="images/goals.jpg" alt="A tracked tech choice with weekly results and 20-game checkpoints"></a><br><strong>Goals &amp; Journal</strong><br>Track a Dojo finding or create a goal. Compare weekly results and 20-game checkpoints, then log a session reflection.</td>
   </tr>
   <tr>
@@ -87,7 +87,7 @@ Look in Scouter’s bottom-left corner for the version. For a crash, tell us the
   </tr>
 </table>
 
-<sub>Screenshots use demo matches. Select an image to see it full size.</sub>
+<sub>Screenshots use demo profiles. The Replays screenshot shows real Melee footage from Slippi Playback. Select an image to see it full size.</sub>
 
 ## Video export
 
