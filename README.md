@@ -18,6 +18,25 @@
 
 Special thanks to the [Dolphin](https://github.com/dolphin-emu/dolphin) and [Ishiiruka](https://github.com/Tinob/Ishiiruka) developers for making Melee playback possible. [Full credits and licenses](CREDITS.md)
 
+## Inside Scouter
+
+<table>
+  <tr>
+    <td width="50%"><a href="images/overview.jpg"><img src="images/overview.jpg" alt="Overview showing a sample player’s rating, character usage and matchup record"></a><br><strong>Overview</strong><br>See who you play, which matchups give you trouble and where to start practicing.</td>
+    <td width="50%"><a href="images/dojo.jpg"><img src="images/dojo.jpg" alt="A Dojo finding about dropping shield against an attacking opponent"></a><br><strong>Dojo</strong><br>Compare similar decisions and jump to real examples, including times your choice worked.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="images/replays.jpg"><img src="images/replays.jpg" alt="Fox hitting Marth on Dream Land in Slippi Playback, with Scouter’s stock markers and a timestamped note"></a><br><strong>Replays &amp; Notes</strong><br>Find a matchup, step through the footage and leave a note on the exact frame.</td>
+    <td width="50%"><a href="images/goals.jpg"><img src="images/goals.jpg" alt="A tracked tech choice with weekly results and 20-game checkpoints"></a><br><strong>Goals &amp; Journal</strong><br>Track a Dojo finding or create a goal. Compare weekly results and 20-game checkpoints, then log a session reflection.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://scouter.win/#highlights"><img src="images/highlights.webp" alt="Sheik takes an Ice Climbers stock without taking damage on Yoshi’s Story"></a><br><strong>Highlights</strong><br>Sheik lands seven hits and finishes the stock offstage at 0%. <a href="https://scouter.win/#highlights">Watch at 60 fps</a> · <a href="images/highlights.jpg">Full-size screenshot</a></td>
+    <td width="50%"><a href="images/presets.png"><img src="images/presets.png" alt="Auto Montage with eight presets and three target lengths"></a><br><strong>Auto Montage</strong><br>Pick a theme like Rivalry or Clutch Factor. Review the cuts and export game footage.</td>
+  </tr>
+</table>
+
+<sub>Scouter uses demo profiles in these previews. Replays and Highlights show real Melee footage captured with Slippi Playback.</sub>
+
 ## Bugs & feedback
 
 [Join the Scouter Discord](https://discord.gg/MvNUzzHwDF) to get help, compare Dojo findings or share clips. You can report a problem there without a GitHub account. To track a report here, choose a form below.
@@ -69,25 +88,6 @@ Look in Scouter’s bottom-left corner for the version. For a crash, tell us the
 
 > [!IMPORTANT]
 > The Windows beta is unsigned. Windows may show an unknown publisher warning. [Verify the installer](https://scouter.win/#unsigned) against the SHA-256 digest on its GitHub release. If the values differ, do not run it. Keep Windows security protections enabled.
-
-## Inside Scouter
-
-<table>
-  <tr>
-    <td width="50%"><a href="images/overview.jpg"><img src="images/overview.jpg" alt="Overview showing a sample player’s rating, character usage and matchup record"></a><br><strong>Overview</strong><br>See who you play, which matchups give you trouble and where to start practicing.</td>
-    <td width="50%"><a href="images/dojo.jpg"><img src="images/dojo.jpg" alt="A Dojo finding about dropping shield against an attacking opponent"></a><br><strong>Dojo</strong><br>Compare similar decisions and jump to real examples, including times your choice worked.</td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="images/replays.jpg"><img src="images/replays.jpg" alt="Fox hitting Marth on Dream Land in Slippi Playback, with Scouter’s stock markers and a timestamped note"></a><br><strong>Replays &amp; Notes</strong><br>Find a matchup, step through the footage and leave a note on the exact frame.</td>
-    <td width="50%"><a href="images/goals.jpg"><img src="images/goals.jpg" alt="A tracked tech choice with weekly results and 20-game checkpoints"></a><br><strong>Goals &amp; Journal</strong><br>Track a Dojo finding or create a goal. Compare weekly results and 20-game checkpoints, then log a session reflection.</td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="images/highlights.jpg"><img src="images/highlights.jpg" alt="Highlights library with a zero-to-death and a list of other plays"></a><br><strong>Highlights</strong><br>Find standout stocks, mark favorites and keep clips from the sessions you want to remember.</td>
-    <td width="50%"><a href="images/presets.png"><img src="images/presets.png" alt="Auto Montage with eight presets and three target lengths"></a><br><strong>Auto Montage</strong><br>Pick a theme like Rivalry or Clutch Factor. Review the cuts and export game footage.</td>
-  </tr>
-</table>
-
-<sub>Screenshots use demo profiles. The Replays screenshot shows real Melee footage from Slippi Playback. Select an image to see it full size.</sub>
 
 ## Video export
 
