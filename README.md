@@ -82,12 +82,9 @@ Look in Scouter’s bottom-left corner for the version. For a crash, tell us the
 
 ## Your first session
 
-1. **Install.** Open the [latest release](https://github.com/emanation-labs/scouter-downloads/releases/latest) and choose the file ending in **`-x64.exe`** under Assets. The blockmap and `latest.yml` support updates. GitHub’s source archives contain this documentation.
+1. **Install Scouter.** Download the **`-x64.exe`** installer from [our latest GitHub release](https://github.com/emanation-labs/scouter-downloads/releases/latest). Windows may show [“Unknown publisher”](https://scouter.win/#unsigned) because the beta is unsigned.
 2. **Pick your games.** Choose your main Slippi folder, a history range and your connect code. If you use multiple accounts, switch profiles or combine them. Matches under 40 seconds are hidden by default.
 3. **Find a pattern.** Run **Analyze** in Overview. Open a finding in **Dojo** and check the examples. Try a different response, track it in **Goals**, and write down what you tried in **Journal**.
-
-> [!IMPORTANT]
-> The Windows beta is unsigned. Windows may show an unknown publisher warning. [Verify the installer](https://scouter.win/#unsigned) against the SHA-256 digest on its GitHub release. If the values differ, do not run it. Keep Windows security protections enabled.
 
 ## Video export
 
