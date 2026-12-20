@@ -12,6 +12,8 @@
 
 **Scouter is a free Windows companion for Melee players.** Find out when you keep getting grabbed out of shield, watch the exchanges behind the numbers, then track what changes over your next few sessions. When you land a zero-to-death, you can save that too.
 
+Once Scouter leaves beta, we’ll release **the full source code** under an open-source license.
+
 ## Thank you, [Fizzi](https://github.com/JLaferri) and the [Project Slippi](https://slippi.gg/) team
 
 **Scouter wouldn’t exist without Slippi.** The replay format you created and [slippi-js](https://github.com/project-slippi/slippi-js) let us analyze matches frame by frame. With [Slippi Playback](https://github.com/project-slippi/Ishiiruka), players can jump from a Dojo finding straight to the exchange behind it.
@@ -130,4 +132,4 @@ Check the lower-left corner of Scouter for updates or get the [latest installer]
 
 [Report a problem](https://github.com/emanation-labs/scouter-downloads/issues/new/choose) · [Report a security issue privately](SECURITY.md) · [Privacy](PRIVACY.md) · [Credits](CREDITS.md) · [scouter.win](https://scouter.win/)
 
-This repository hosts downloads, documentation and support. Scouter’s application source is private. The game and emulator are distributed separately. Scouter is an independent project unaffiliated with Nintendo, HAL Laboratory or Project Slippi.
+This repository hosts downloads, documentation and support. Scouter’s source code is private during beta. The game and emulator are distributed separately. Scouter is an independent project unaffiliated with Nintendo, HAL Laboratory or Project Slippi.
