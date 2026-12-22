@@ -10,7 +10,7 @@
   &nbsp; · &nbsp; <a href="https://github.com/emanation-labs/scouter-downloads/issues/new/choose"><strong>Bugs &amp; feedback</strong></a>
 </p>
 
-**Scouter is a free Windows companion for Melee players.** Find out when you keep getting grabbed out of shield, watch the exchanges behind the numbers, then track what changes over your next few sessions. When you land a zero-to-death, you can save that too.
+**Scouter is a free Windows companion for Melee players.** It’s a replay hub where you can search your Slippi matches by character, stage, or date and watch them right in the app. Find out when you keep getting grabbed out of shield, watch the exchanges behind the numbers, then track what changes over your next few sessions. When you land a zero-to-death, you can save that too.
 
 Once Scouter leaves beta, we’ll release **the full source code** under an open-source license.
 
