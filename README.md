@@ -9,10 +9,25 @@
   &nbsp; · &nbsp; <a href="#troubleshooting">Troubleshooting</a>
   &nbsp; · &nbsp; <a href="https://github.com/emanation-labs/scouter-downloads/issues/new/choose"><strong>Bugs &amp; feedback</strong></a>
 </p>
+<p align="center">
+  <sub>The beta installer is unsigned, so Windows SmartScreen may show “Windows protected your PC” or “Unknown publisher”. <a href="https://scouter.win/#unsigned">What to expect</a></sub>
+</p>
 
 **Scouter is a free Windows companion for Melee players.** It’s a replay hub where you can search your Slippi matches by character, stage, or date and watch them right in the app. Find out when you keep getting grabbed out of shield, watch the exchanges behind the numbers, then track what changes over your next few sessions. When you land a zero-to-death, you can save that too.
 
+**Your replays stay on your PC.** Dojo uses frame-by-frame analysis, statistics and machine learning to find patterns in your games. Scouter uses **no large language models (LLMs)** to analyze your play or write advice. [Privacy details](PRIVACY.md)
+
 Once Scouter leaves beta, we’ll release **the full source code** under an open-source license.
+
+## What’s new in [Scouter 0.21.0](https://github.com/emanation-labs/scouter-downloads/releases/tag/v0.21.0)
+
+We overhauled Dojo’s analysis engine for all 26 characters.
+
+- **Same move, different results.** Your forward smash might get punished on shield and still be one of your best edgeguards. Dojo looks at those situations separately.
+- **Recovery comparisons.** Compare similar attempts to see whether you got caught on the way back or after landing.
+- **Better timing cues.** If you got hit trying to laser, Dojo can tell you how often you were interrupted before the shot came out.
+
+**Already have a report?** Choose **Overview → Reanalyze** once to refresh it. [All releases](https://github.com/emanation-labs/scouter-downloads/releases)
 
 ## Thank you, [Fizzi](https://github.com/JLaferri) and the [Project Slippi](https://slippi.gg/) team
 
@@ -84,7 +99,7 @@ Look in Scouter’s bottom-left corner for the version. For a crash, tell us the
 
 ## Your first session
 
-1. **Install Scouter.** Download the **`-x64.exe`** installer from [our latest GitHub release](https://github.com/emanation-labs/scouter-downloads/releases/latest). Windows may show [“Unknown publisher”](https://scouter.win/#unsigned) because the beta is unsigned.
+1. **Install Scouter.** Download the **`-x64.exe`** installer from [our latest GitHub release](https://github.com/emanation-labs/scouter-downloads/releases/latest). If [Windows SmartScreen](https://scouter.win/#unsigned) appears, check that you downloaded the installer from this repository. Select **More info → Run anyway** if you trust the file and Windows offers that option.
 2. **Pick your games.** Choose your main Slippi folder, a history range and your connect code. If you use multiple accounts, switch profiles or combine them. Matches under 40 seconds are hidden by default.
 3. **Find a pattern.** Run **Analyze** in Overview. Open a finding in **Dojo** and check the examples. Try a different response, track it in **Goals**, and write down what you tried in **Journal**.
 
