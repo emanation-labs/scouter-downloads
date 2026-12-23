@@ -19,15 +19,27 @@
 
 Once Scouter leaves beta, we’ll release **the full source code** under an open-source license.
 
-## What’s new in [Scouter 0.21.0](https://github.com/emanation-labs/scouter-downloads/releases/tag/v0.21.0)
+## What’s new in [Scouter 0.22.3](https://github.com/emanation-labs/scouter-downloads/releases/tag/v0.22.3) — Tracking Your Progress
 
-We overhauled Dojo’s analysis engine for all 26 characters.
+**Are you getting better at Melee?** Your win rate can stay flat while your opponents get stronger. Open **Overview → Progress** to see what’s changed.
 
-- **Same move, different results.** Your forward smash might get punished on shield and still be one of your best edgeguards. Dojo looks at those situations separately.
-- **Recovery comparisons.** Compare similar attempts to see whether you got caught on the way back or after landing.
-- **Better timing cues.** If you got hit trying to laser, Dojo can tell you how often you were interrupted before the shot came out.
+### 📈 Progress
 
-**Already have a report?** Choose **Overview → Reanalyze** once to refresh it. [All releases](https://github.com/emanation-labs/scouter-downloads/releases)
+- Start with **Actual Results**. Use **Matchup Adjusted** to keep the matchup mix consistent or **Rated Rivals** to compare ranked games against similarly rated opponents.
+- Pick any two weeks with the same character. Check opponent MMR, your ranked rating and past season finishes.
+- See how often you won when you reached last stock first and when your opponent did.
+- **Dojo → Over Time** points out when tougher opponents or different matchups may explain a change in results.
+
+### 🎬 Play of the Session
+
+- Watch your best play in Overview. Loop the clip or jump to a specific move.
+
+### ⚡ Performance & Fixes
+
+- Scouter finds matches faster. Retry an incomplete analysis without waiting for 20 new games.
+- Improved goal tracking, playback, exports and safeguards for saved data.
+
+**Existing users** — Run **Analyze** once after updating to set an accurate baseline for new custom goals. Your existing goals stay intact. [All releases](https://github.com/emanation-labs/scouter-downloads/releases)
 
 ## Thank you, [Fizzi](https://github.com/JLaferri) and the [Project Slippi](https://slippi.gg/) team
 
